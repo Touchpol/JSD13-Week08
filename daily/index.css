@@ -1,0 +1,27 @@
+.thai-flag {
+  width: 450px; /* สามารถปรับขนาดความกว้างตามต้องการ */
+  height: 300px; /* สัดส่วนความกว้างต่อความสูงคือ 3:2 */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* เพิ่มเงาให้ธงดูมีมิติ */
+  display: flex;
+  flex-direction: column;
+}
+
+.stripe {
+  width: 100%;
+}
+
+/* กำหนดสัดส่วนความหนาของแต่ละแถบสี (รวมกันได้ 100%) */
+.red {
+  height: 20%;
+  background-color: #a51d24; /* โทนสีแดงธงชาติไทย */
+}
+
+.white {
+  height: 10%;
+  background-color: #f4f5f8; /* โทนสีขาว */
+}
+
+.blue {
+  height: 40%;
+  background-color: #241d4f; /* โทนสีน้ำเงินแก่ธงชาติไทย */
+}
